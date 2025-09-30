@@ -1,0 +1,7 @@
+# commitfmt configuration file
+
+# Maximum subject line length (default: 50)
+subject_max_length = 50
+
+# Maximum body line length (default: 72)
+body_max_line_length = 72
